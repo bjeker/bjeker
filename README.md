@@ -1,4 +1,4 @@
-### Yo! Welcome to my code
+### Yo
 - Developing in Java and C++
 - Web development in JavaScript, TypeScript, HTML, and CSS
 - Unreal Engine 5
