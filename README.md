@@ -1,4 +1,4 @@
-### Yo
+### Hey there,
 - Developing in Java and C++
 - Web application development in Java, Spring Boot, Angular, JavaScript, TypeScript, HTML, and CSS
 - Unreal Engine 5, experimenting with Godot
