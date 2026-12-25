@@ -6,6 +6,6 @@
 - Itch.io Game Development Profile <a href="https://bjeker.itch.io/" target="_blank">bjeker.itch.io</a>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,angualar,js,ts,selenium,html,css,cpp,unreal,godot,git" />
+    <img src="https://skillicons.dev/icons?i=java,spring,angular,js,ts,selenium,html,css,cpp,unreal,godot,git" />
   </a>
 </p>
